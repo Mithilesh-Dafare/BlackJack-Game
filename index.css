@@ -1,0 +1,36 @@
+*{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 10px;
+    padding: 5px;
+    color: whitesmoke;
+}
+
+body {
+    background-image: url("https://imgs.search.brave.com/jtROBA_9Dx0brHpADde_UJN4Dt7YsgpNmpo5LPblm9o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9ncmVlbi1ibGFj/a2JvYXJkXzg0NDg1/LTEyOC5qcGc_c2Vt/dD1haXNfaHlicmlk");
+    background-size: cover;
+}
+
+h1 {
+    color: goldenrod;
+}
+
+#message-el {
+    font-style: italic;
+}
+
+button {
+    color: #016f32;
+    width: 150px;
+    background: goldenrod;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-weight: bold;
+    border: none;
+    border-radius: 2px;
+}
+
+.btn {
+    margin: 20px;
+}
